@@ -100,7 +100,7 @@ nav ul {
     height: 1vh;
 }
 .center {
-    background-image: url(/the-image-is-of-a-rusted-metal-surface-with-many-small-holes-free-photo.webp);
+    background-image: url(https://static.vecteezy.com/system/resources/previews/055/623/567/large_2x/the-image-is-of-a-rusted-metal-surface-with-many-small-holes-free-photo.jpg);
 }
 .nav-ul li {
     display: flex;
@@ -169,6 +169,7 @@ main {
     border-radius: 4px;
     background-color: black;
 }
+
 .left{
     align-self: flex-start;
 }
@@ -181,15 +182,15 @@ main {
     size: 40%;
 }
     /*Background resolution: 1920x620*/
-.background_halflife {
+.bg-half-life {
     background-image: url(https://images.launchbox-app.com//a3e72c3d-47b8-488c-a8ba-0074d019e4b8.jpg);
     background-size: cover;
 }
-.background_opposingforce {
+.bg-opposing-force {
     background-image: url(https://images.launchbox-app.com//ce638ad1-bb71-45a2-aff3-ae65478d418f.png);
     background-size: cover;
 }
-.background_blueshift {
+.bg-blue-shift {
     background-image: url(https://images.launchbox-app.com//5d6feafe-dbe1-4909-94f9-84ccd5005933.png);
     background-size: cover;
 }
@@ -199,9 +200,6 @@ main {
     padding-bottom: 100px;
     width: 500px;
     filter: drop-shadow(15px 15px 15px rgb(0, 0, 0));
-}
-.logohl {
-    padding-left: 10px;
 }
 
 .bgbox2 {
@@ -225,13 +223,19 @@ button{
     margin-bottom: 20px;
     transition: background-color 0.5s, color 0.5s;
 }
-.tf2logo {
+.logo2 {
     width: 300px;
     padding-bottom: 1rem;
+    transition: width 0.7s;
 }
-.p2logo {
+.logo2 {
     width: 300px;
     padding-bottom: 1rem; 
+    transition: width 0.7s;
+}
+.logo2:hover {
+    width: 350px;
+    transition: width 0.7s;
 }
 button:hover{
     color: #000000;
@@ -249,6 +253,84 @@ button:hover{
 .p2 {
     background-image: url(https://images.launchbox-app.com//52a46cc0-e332-4cd2-9e79-e7cb8df28597.jpg);
     background-size: cover;
+}
+/* box-bitem agregar para spans, es el div de la compra 
+buy-text para texto compra
+*/
+
+.bremove {
+    border: none;
+    width: 55px;
+    height: 25px;
+    padding: 3px;
+    align-items: normal;
+    margin: auto;
+}
+
+#cart{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-evenly;
+    overflow: visible;
+    height: auto;
+}
+.buybox{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    padding:5px;
+}
+.box-confirm{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;   
+}
+
+
+#lista-carrito{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+    height: auto;
+    
+}
+.buyinnerL{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: left;
+}
+.buyinnerR{
+    display: flex;
+    flex-direction: column;
+    align-items: right;
+    justify-content: right;
+}
+
+#userdata{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+    width: auto;
+    height: 200px;
+}
+.ubox{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;    
+}
+.btn-margin{
+    display: flex;
+    margin-left:0px;
+}
+#btn-remove{
+    margin-left: 0px;
+    padding: 0px;
 }
 .footerfx {
     width: 100vw;
