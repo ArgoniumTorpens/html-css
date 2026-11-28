@@ -31,32 +31,3 @@ const productos = [
     type:2,
     }
 ];
-
-/*      id: producto.id,
-      nombre: producto.nombre,
-      precio: producto.precio, */
-
-
-/*
-funcion crea elementos. DOM 
-add textContent(), querySelectorAll() .forEach() implementar para estilos.
-.createElement("Type") crea elementos en el DOM luego .appendChild() para agregar
-.innerHTML, element.remove() lo remueve por completo., probar de usar con `{i}`
-eventos:click, keypress,submit,mouseover,load
-let btn = document.getElementById("click",function(){...})
-localStorage(se guardan al cerrar en pares clave-valor) sessionStorage
- localStorage:
- - guardar:localStorage.setItem("Usuario", "Pedro")
- - obtener:localStorage.getItem("Usuario")
- - eliminar: localStorage.removeItem("Usuario")
- - eliminar todos:localStorage.clear()
- sessionStorage:
- Usa los mismos 
-
- CARRITO
- En carrito hacer funcion con boton para eliminar que saque elemento con getElementById.
- DEBE TENER: Agregar, Eliminar, Vaciar carrito.
- Para guardar en local: JSON.stringify(carrito)
- Para conseguirlo de vuelta: JSON.parse()
- CONSIDERAR = addEventListener("DOMContentLoaded")
-*/

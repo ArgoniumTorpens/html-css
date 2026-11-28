@@ -181,7 +181,7 @@ main {
     height: 180px;
     size: 40%;
 }
-    /*Background resolution: 1920x620*/
+
 .bg-half-life {
     background-image: url(https://images.launchbox-app.com//a3e72c3d-47b8-488c-a8ba-0074d019e4b8.jpg);
     background-size: cover;
@@ -257,9 +257,6 @@ button:hover{
     background-image: url(https://images.launchbox-app.com//52a46cc0-e332-4cd2-9e79-e7cb8df28597.jpg);
     background-size: cover;
 }
-/* box-bitem agregar para spans, es el div de la compra 
-buy-text para texto compra
-*/
 
 .bremove {
     border: none;

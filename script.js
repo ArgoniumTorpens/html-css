@@ -1,8 +1,9 @@
 const products = document.getElementById('products');
 const featured = document.getElementById('featured');
-
+//Carga los productos de data.js en la pagina. 
+//Se verifica la ubicacion de los elementos en el array para cargarlos con estilos diferentes y mejorar la experiencia visual de la pagina.
 function loadProducts(arr) {
-    //box left if k2 +1 box right if k2 +0 
+    
     products.innerHTML="";
     featured.innerHTML="";
     let htmlproduct="";
