@@ -54,10 +54,19 @@ function finalizarCompra() {
 
   // Guardamos el total ANTES de vaciar el carrito
   const total = calcularTotal();
-  if(confirm("Confirmar la compra?")){
+if (confirm("¿Confirmar la compra?")) {
     vaciarCarrito();
-    window.location.href = "index.html";
-  }
+
+    // Mostrar mensaje de éxito
+    const lista = document.getElementById("lista-carrito");
+    lista.innerHTML = `<p style="font-size:1.5rem; padding:20px;">✅ Compra confirmada. ¡Gracias por tu compra!</p>`;
+    document.getElementById("total-carrito").textContent = "";
+
+    // Redirigir después de 2 segundos
+    setTimeout(() => {
+        window.location.href = "index.html";
+    }, 2000);
+}
 }
 
 mostrarCarrito();

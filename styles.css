@@ -245,6 +245,9 @@ button:hover{
     margin-left: 0px;
     margin-bottom: 20px;
 }
+.text-alt {
+    color: black;
+}
 .tf2 {
     background-image: url(https://images.launchbox-app.com//c209e13a-b9f0-4e24-ba63-a08450f1a580.jpg);
     background-size: cover;
